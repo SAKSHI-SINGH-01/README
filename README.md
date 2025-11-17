@@ -1,6 +1,4 @@
 # README
-Introduction
-
 Hi, I'm Sakshi — Backend Engineer | Distributed Systems | Java | Cloud
 Passionate about building scalable backend systems, automation, and clean engineering.
 
@@ -16,6 +14,7 @@ DevOps & Cloud: Docker, Kubernetes, OCI, Git, CI/CD
 Other: Redis, Kafka (learning), LangChain, RAG
 
 📌 Highlighted Projects
+
 🔹 YouTube Transcript Summarizer (NLP | Python | Streamlit)
 
 A web application that extracts YouTube transcripts, performs smart summarization using NLP, and supports multiple summary lengths & export formats.
